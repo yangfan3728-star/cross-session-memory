@@ -1,0 +1,17 @@
+{
+  "name": "@xiaoyuan/cross-session-memory",
+  "version": "2.0.0",
+  "description": "跨会话记忆增强插件 - 向量检索版",
+  "type": "module",
+  "keywords": ["openclaw", "plugin", "memory", "vector-search", "ollama"],
+  "author": "小圆 ⭕ <yangfan3728@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/cross-session-memory"
+  },
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  },
+  "dependencies": {}
+}
